@@ -1,0 +1,166 @@
+
+    body{
+        margin-left: 25px;
+    }
+    .cart-button{
+        background-color: rgb(255, 196, 0);
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding-left:80px;
+        padding-right:80px;
+        padding-top:18px;
+        padding-bottom:18px;
+        cursor: pointer;
+        font-weight: 600;
+        font-family: 'Roboto', Arial, sans-serif;
+        font-size:16px;
+        font-stretch:100%;
+        margin-right: 6px;
+        transition: opacity 0.2s;
+        transition: box-shadow 0.15s;
+        box-sizing: border-box;
+        letter-spacing: 0.5px;
+        align-items: center;
+    }
+    .cart-button:hover {
+        box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.1);
+        opacity: 0.84;}
+   
+    .cart-button:active {
+        opacity: 0.5;
+    }
+
+    .buy-button{
+        background-color:rgb(251 100 27);
+        color: aliceblue;
+        
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: 600;
+        font-family: 'Roboto', Arial, sans-serif;
+        font-size: 16px;
+        transition: opacity 0.2s;
+        transition: box-shadow 0.15s;
+        padding-left:80px;
+        padding-right:80px;
+        padding-top:18px;
+        padding-bottom:18px;
+        box-sizing: border-box;
+        letter-spacing: 0.5px;
+        align-items: center;
+}
+     .buy-button:hover{
+    box-shadow: 2px 3px 3px rgb(0, 0, 0,0.1 );
+    opacity: 0.84;
+} 
+     .buy-button:active{
+    opacity: 0.5;
+     }  
+
+    
+    .Emi-button{
+        color: rgb(255,255,255);
+        background-color: rgb(11, 218, 200);
+        border-radius: 4px;
+        border: none;
+        transition: opacity 0.2s;
+        cursor: pointer;
+        margin-left: 6px;
+        transition: box-shadow 0.15s; 
+        padding-left:80px;
+        padding-right:80px;
+        padding-top:18px;
+        padding-bottom:18px;   
+        font-family: 'Roboto', Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 600;  
+        letter-spacing: 0.5px;
+    }
+
+    .Emi-button:hover{
+        opacity: 0.84;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+        opacity: 0.84;       
+    }
+    .Emi-button:active{
+        opacity: 0.5;
+    }
+     .product-name{
+        font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+        font-size: 25px;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-bottom: 8px;
+
+     }
+
+       .product-price{
+        font-family: 'Roboto', Arial, sans-serif;
+        font-size: 25px;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-bottom: 8px;
+       } 
+
+       .car-model-1-button{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        border-radius: 4px;
+        cursor: pointer;
+        }
+
+       .car-model-2-button{
+         padding-left: 20px;
+         padding-right: 20px;
+         padding-top: 8px;
+         padding-bottom: 8px;
+         border-radius: 4px;
+         border: none;
+         cursor: pointer;
+       }
+
+         
+        .car-model-3-button{
+           padding-left: 20px;
+           padding-right: 20px;
+           padding-top: 8px;
+           padding-bottom: 8px;
+           border-radius: 4px;
+           border: none;
+           cursor: pointer;
+         }
+        .varient{
+            font-family: 'Roboto', Arial, sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: rgb(44, 43, 43);
+            margin-bottom: 8px;
+         }
+         .product-description{
+            font-family: 'Roboto', Arial, sans-serif;
+            font-size: 11px;
+            font-weight: 400;
+            color: rgb(44, 43, 43);
+            margin-bottom: 8px;
+            margin-top: 15px;
+            
+         }
+         .product-details{
+            font-family: 'Roboto', Arial, sans-serif;
+            font-size: 11px;
+            font-weight: 400;
+            color: rgb(44, 43, 43);
+            margin-bottom: 8px;
+            margin-top:10px;
+            margin-left: 10px;
+         }
+         .product-image {
+             width: 500px;
+             height: 300px;
+             object-fit: cover;
+             display: block;
+      }
